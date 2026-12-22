@@ -1,0 +1,4 @@
+Classifier,CV F1-score,Holdout F1-score,CV ROC-AUC,Holdout ROC-AUC,F1-score Difference,ROC-AUC Difference
+Logistic Regression,0.6441,0.6554,0.8674,0.8718,0.0112,0.0044
+k-NN,0.6992,0.6978,0.8583,0.8585,-0.0014,0.0002
+CatBoost,0.8334,0.8357,0.9403,0.9458,0.0023,0.0055

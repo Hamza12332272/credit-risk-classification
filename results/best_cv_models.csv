@@ -1,0 +1,4 @@
+Classifier,Parameters,Precision,Recall,F1-score,F1 Std,Balanced Accuracy,ROC-AUC,Fit Time (s),Score Time (s)
+Logistic Regression,{'classifier__C': 100},0.7642,0.5567,0.6441,0.0059,0.7544,0.8674,0.0979,0.0349
+k-NN,{'classifier__n_neighbors': 5},0.8397,0.5991,0.6992,0.0114,0.7836,0.8583,0.0578,0.2062
+CatBoost,"{'classifier__depth': 6, 'classifier__learning_rate': 0.2}",0.9645,0.7337,0.8334,0.0074,0.8631,0.9403,1.5609,0.0339

@@ -1,0 +1,7 @@
+Classifier,Scaling,Precision,Recall,F1-score,Balanced Accuracy,ROC-AUC
+Logistic Regression,With Scaling,0.7642,0.5567,0.6441,0.7544,0.8674
+Logistic Regression,Without Scaling,0.7583,0.4525,0.5667,0.7061,0.85
+k-NN,With Scaling,0.8397,0.5991,0.6992,0.7836,0.8583
+k-NN,Without Scaling,0.6377,0.4803,0.5479,0.702,0.8054
+CatBoost,With Scaling,0.9645,0.7337,0.8334,0.8631,0.9403
+CatBoost,Without Scaling,0.9645,0.7337,0.8334,0.8631,0.9403
